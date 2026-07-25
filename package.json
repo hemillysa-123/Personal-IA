@@ -1,0 +1,6 @@
+{
+  "name": "personal-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal trainer virtual que conversa com o usuário e gera treinos personalizados com IA."
+}
